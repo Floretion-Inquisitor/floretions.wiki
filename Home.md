@@ -1,6 +1,16 @@
 **The Cauchy-Schwarz Inequality**
 $$\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)$$
+
 ## Additional Notes on Floretions
+
+| 3rd-order |   binary    | decimal | floretion |
+|-----------|-------------|---------|-----------|
+| 1_1_1     | 001_001_001 |   73   | iii       |
+| 1_1_2     | 001_001_010 |   74   | iij       |
+| 1_1_4     | 001_001_100 |   76   | iik       |
+| 1_1_7     | 001_001_111 |   79   | iie       |
+| 1_2_1     | 001_010_001 |   81   | iji       |
+| 1_2_2     | 001_010_010 |   82   | ijj       |
 
 Before diving into the main question, I would like to share some pertinent observations that add richness to the problem space. It is noted in the OEIS sequence [A308496](https://oeis.org/A308496) that any \(n\)-th order floretion $x = q_1 f_1 + \ldots + q_m f_m$ , where $q_1, \ldots, q_m$ are real numbers and \( f_1, \ldots, f_m \) are floretion base vectors, can be visualized as a 2D black-and-white image with resolution \( 2^n \times 2^n \), using the coefficients to control the pixel brightness levels.
 
