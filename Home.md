@@ -3,14 +3,44 @@ $$\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \
 
 ## Additional Notes on Floretions
 
-| 3rd-order |   binary    | decimal | floretion |
-|-----------|-------------|---------|-----------|
-| 1_1_1     | 001_001_001 |   73   | iii       |
-| 1_1_2     | 001_001_010 |   74   | iij       |
-| 1_1_4     | 001_001_100 |   76   | iik       |
-| 1_1_7     | 001_001_111 |   79   | iie       |
-| 1_2_1     | 001_010_001 |   81   | iji       |
-| 1_2_2     | 001_010_010 |   82   | ijj       |
+| Order | Octal  |    Binary    | Decimal | Floretion |
+|-------|--------|--------------|---------|-----------|
+|   1   |    1   |        001   |     1   |     i     |
+|   1   |    2   |        010   |     2   |     j     |
+|   1   |    4   |        100   |     4   |     k     |
+|   1   |    7   |        111   |     7   |     e     |
+|   2   |   11   |     001_001  |     9   |    ii     |
+|   2   |   12   |     001_010  |    10   |    ij     |
+|   2   |   14   |     001_100  |    12   |    ik     |
+|   2   |   17   |     001_111  |    15   |    ie     |
+|   2   |   21   |     010_001  |    17   |    ji     |
+|   2   |   22   |     010_010  |    18   |    jj     |
+|   2   |   24   |     010_100  |    20   |    jk     |
+|   2   |   27   |     010_111  |    23   |    je     |
+|   2   |   41   |     100_001  |    33   |    ki     |
+|   2   |   42   |     100_010  |    34   |    kj     |
+|   2   |   44   |     100_100  |    36   |    kk     |
+|   2   |   47   |     100_111  |    39   |    ke     |
+|   2   |   71   |     111_001  |    57   |    ei     |
+|   2   |   72   |     111_010  |    58   |    ej     |
+|   2   |   74   |     111_100  |    60   |    ek     |
+|   2   |   77   |     111_111  |    63   |    ee     |
+|   3   |  111   |  001_001_001 |    73   |   iii     |
+|   3   |  112   |  001_001_010 |    74   |   iij     |
+|   3   |  114   |  001_001_100 |    76   |   iik     |
+|   3   |  117   |  001_001_111 |    79   |   iie     |
+|   3   |  121   |  001_010_001 |    81   |   iji     |
+|   3   |  122   |  001_010_010 |    82   |   ijj     |
+|   3   |  124   |  001_010_100 |    84   |   ijk     |
+|   3   |  127   |  001_010_111 |    87   |   ije     |
+|   3   |  141   |  001_100_001 |    97   |   iki     |
+|   3   |  142   |  001_100_010 |    98   |   ikj     |
+|   3   |  144   |  001_100_100 |   100   |   ikk     |
+|   3   |  147   |  001_100_111 |   103   |   ike     |
+|   3   |  171   |  001_111_001 |   121   |   iei     |
+|   3   |  172   |  001_111_010 |   122   |   iej     |
+|   3   |  174   |  001_111_100 |   124   |   iek     |
+|   3   |  177   |  001_111_111 |   127   |   iee     |
 
 Before diving into the main question, I would like to share some pertinent observations that add richness to the problem space. It is noted in the OEIS sequence [A308496](https://oeis.org/A308496) that any \(n\)-th order floretion $x = q_1 f_1 + \ldots + q_m f_m$ , where $q_1, \ldots, q_m$ are real numbers and \( f_1, \ldots, f_m \) are floretion base vectors, can be visualized as a 2D black-and-white image with resolution \( 2^n \times 2^n \), using the coefficients to control the pixel brightness levels.
 
