@@ -2,7 +2,7 @@
 $$\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)$$
 ## Additional Notes on Floretions
 
-Before diving into the main question, I would like to share some pertinent observations that add richness to the problem space. It is noted in the OEIS sequence [A308496](https://oeis.org/A308496) that any \(n\)-th order floretion $x = q_1 f_1 + \ldots + q_m f_m$ , where \( q_1, \ldots, q_m \) are real numbers and \( f_1, \ldots, f_m \) are floretion base vectors, can be visualized as a 2D black-and-white image with resolution \( 2^n \times 2^n \), using the coefficients to control the pixel brightness levels.
+Before diving into the main question, I would like to share some pertinent observations that add richness to the problem space. It is noted in the OEIS sequence [A308496](https://oeis.org/A308496) that any \(n\)-th order floretion $x = q_1 f_1 + \ldots + q_m f_m$ , where $q_1, \ldots, q_m$ are real numbers and \( f_1, \ldots, f_m \) are floretion base vectors, can be visualized as a 2D black-and-white image with resolution \( 2^n \times 2^n \), using the coefficients to control the pixel brightness levels.
 
 ### The Aesthetic Issue and Its Resolution
 
