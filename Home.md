@@ -1,7 +1,7 @@
 ## What is a floretion?
 
 It is helpful to start with basic building blocks and work our way up. 
-1. **Quaternions:** Before diving into the depths of floretions, it's crucial to understand their closest relative—the quaternions. The quaternion numbers $Q_8$ are a number system (also known as a mathematical group) that extends the complex numbers and are generally represented as $ a + bi + cj + dk $, where $a, b, c, d$ are real numbers and $ i, j, k $ are the fundamental quaternion units with $ i^2 = j^2 = k^2 = ijk = -1 $. The multiplication follows specific rules, such as $ij = k, ji = -k, jk = i, kj = -i $, and so on. For our purposes, we'll refer to the unit element as $ e $ instead of $ 1 $ from now on to avoid confusion when transitioning to floretions.
+1. **Quaternions:** Before diving into the depths of floretions, it's crucial to understand their closest relative—the quaternions. The quaternion numbers $Q_8$ are a number system (also known as a mathematical group) that extends the complex numbers and are generally represented as $a + bi + cj + dk$, where $a, b, c, d$ are real numbers and $ i, j, k $ are the fundamental quaternion units with $ i^2 = j^2 = k^2 = ijk = -1 $. The multiplication follows specific rules, such as $ij = k, ji = -k, jk = i, kj = -i $, and so on. For our purposes, we'll refer to the unit element as $ e $ instead of $ 1 $ from now on to avoid confusion when transitioning to floretions.
 
 2. Similar to Euclidean base vectors, we may consider elements from the quaternion direct product space \( Q_8 \times Q_8 \times \ldots \times Q_8 \). For example, for $ n=2 $, $ (j, i) $, $ (e,-k)$, and $ (-e,k) $ are such elements. The unit in this space is $(e, e, \ldots, e) $.
 
