@@ -14,6 +14,6 @@ A formal definition is given here [A308496](https://oeis.org/A308496). An in-dep
 4. Associate digits with quaternions as: `1 ↔ i`, `2 ↔ j`, `4 ↔ k`, `7 ↔ e` where the latter is the unit. Thus `1427` becomes `ikje` and `1174` becomes `iiek`
 5. Multiply `ikje · iiek` quaternion by quaternion, bringing any negative signs out the front:
 
-ikje · iiek = (i · i)(k · i)(j · e)(e · k)
-= (-e)(j)(j)(k)
-= -ejjk
+**ikje · iiek = (i · i)(k · i)(j · e)(e · k)**
+**= (-e)(j)(j)(k)**
+**= -ejjk**
