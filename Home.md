@@ -5,7 +5,7 @@ Given two whole numbers, e.g. 791 and 636, two questions to ask first are:
 1. Are these floretions?
 2. How is multiplication defined?
 
-A formal definition is given here [A308496](https://oeis.org/A308496). An in-depth paper for 2nd order only (as it was written before the general definition) which includes matrix representations is [here](https://oeis.org/A173343/a173343.pdf). Assuming the reader is familiar with quaternion multiplication, here is a short answer:
+A formal definition is given here [A308496](https://oeis.org/A308496). Assuming the reader is familiar with quaternion multiplication, here is a short answer:
 
 ### Steps
 1. Convert each number to octal: `791 → 1427`, `636 → 1174`
