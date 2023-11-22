@@ -1,4 +1,4 @@
-
+![7-th order floretion](https://github.com/Floretion-Inquisitor/floretions/blob/main/base_vec1111111_0000007.png)
 ## Basic Introduction
 
 Given two whole numbers, e.g. 791 and 636, two questions to ask first are:
