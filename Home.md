@@ -1,4 +1,5 @@
-![7-th order floretion](https://github.com/Floretion-Inquisitor/floretions/blob/main/base_vec1111111_0000007.png)
+
+<img width="512" height="512" alt="Untitled" src="https://github.com/user-attachments/assets/d29a9365-9f41-4664-beab-8a738cfa1668" />
 
 ## Floretions
 
